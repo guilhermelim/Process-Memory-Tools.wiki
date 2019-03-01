@@ -28,11 +28,8 @@ De principio o `Main.cpp` pode parecer complicado de entender devido a quantidad
 ```cpp
 //	INCLUDES
 #include "pch.h"
-#include <iostream>
 #include "MemoryTools.h"
 #include "UI.h"
-#include <Windows.h>
-#include <thread>
                                                                                                                                                                                                                                  
 //	Program Settings
 using namespace std;
