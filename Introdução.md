@@ -153,7 +153,7 @@ Você também pode criar os seus próprios modelos personalizados de UI através
 * Font: ANSI Shadow
 * Character Width: Full
 * Character Height: Full
-<br />
+
 ![UIGenerator](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/UIGenerator.gif?raw=true)
 
 # Uma breve apresentação do arquivo `MemoryTools.h`<br />
