@@ -134,7 +134,8 @@ void SetTitle() {
 
 ```
 /*
-Você pode criar modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE BUILDING).
+Você pode criar modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE%20BUILDING).
+
 ![UIGenerator](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/UIGenerator.gif?raw=true)
 
 # Uma breve apresentação do arquivo `MemoryTools.h`<br />
