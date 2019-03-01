@@ -8,4 +8,9 @@ O altruísta projeto nasceu ao constatar-se a ausência de bibliotecas para o de
 
 É fato que existe diversos projetos que realizam este trabalho. Muitas delas com pouca qualidade e outras excelentes e com _features_ realmente interessantes, contudo em alguns contextos podem não ser uma solução adequada devido aos mais diversos fatores como _complexidade_, _ausência de documentação ou qualidade na mesma_, _falta de suporte a tipos de dados personalizados na leitura/escrita na memoria_ (Ex: binário, Byte, 2 Bytse, 4 Bytes e etc ), _falta de suporte a arquiteturas x86 e x64_.
 
-Com o apoio e contribuição de alguns pioneiros na produção e desenvolvimento de conteúdo relacionado a Cheats no Brasil a comunidade [{ Code Building }](https://codebuilding.org/) teve papel determinante para o desenvolvimento deste material.
+Com o apoio e contribuição de alguns pioneiros na produção e desenvolvimento de conteúdo relacionado a Cheats no Brasil a comunidade [{ Code Building }](https://codebuilding.org/) teve papel determinante para o desenvolvimento deste material. Não posso deixar de mencionar que grande parte desse material foi insuflado da serie de vídeo aulas no YouTube do [SmoLL-iCe](https://github.com/SmoLL-iCe) acessível através da play list [C++ Tutoriais](https://www.youtube.com/playlist?list=PLBNeb8Dv3L2xshwNEsUK30hB3SRyuuxWL).
+
+# Nossa Missão
+> Desenvolver e Simplificar o desenvolvimento de Cheats com designe de código elegante, resiliência e rápida intrusão para os noviços.
+
+Está ferramenta tem como foco programadores Brasileiros, Portugueses e outras nacionalidades e públicos de linguá portuguesa. Temos o esforço de ao codificar e comentar os trechos de código, de escrevê-los em português, contudo as funções do programa estarão quase sempre em inglês para fins de organização e designer de código mais elegante.
