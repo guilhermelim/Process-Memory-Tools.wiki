@@ -26,89 +26,16 @@ No Projeto há apenas trés arquivos relevantes que você certamente irá abrir,
 De principio o `Main.cpp` pode parecer complicado de entender devido a quantidade de Hotkeys implementadas. Mas não se preocupe, elas foram feitas para poupar o seu trabalho e se você desejar, fique a vontade para apagar todas as hotkeys e posteriormente implementá-las ou não a sua maneirei.
 
 ```cpp
-//	INCLUDES
+//  INCLUDES
 #include "pch.h"
 #include "MemoryTools.h"
 #include "UI.h"
                                                                                                                                                                                                                                  
-//	Program Settings
+//  Program Settings
 using namespace std;
-
 DWORD PROCESS_ID;
-BOOL  dwFlagThreadsStatus = true;	// Flag de Status de Threads (TRUE -> ResumeThreads | FALSE -> SuspendThreads)
 
-//	HOTKEYS
-#pragma region Hotkeys
-void HotkeySuspend() {
-	bool CheckPress;
-	while (true) {
-
-		if (GetAsyncKeyState(VK_SHIFT) < 0 && GetAsyncKeyState(VK_F1) < 0) {
-			if (CheckPress == true) {
-				CheckPress = false;
-				if (dwFlagThreadsStatus == true) {
-					SuspendThreads(PROCESS_ID);
-					dwFlagThreadsStatus = false;
-				}
-			}
-		}
-		else
-		{
-			CheckPress = true;
-		}
-	}
-}
-void HotkeyResume() {
-	bool CheckPress;
-	while (true) {
-
-		if (GetAsyncKeyState(VK_SHIFT) < 0 && GetAsyncKeyState(VK_F2) < 0) {
-			if (CheckPress == true) {
-				CheckPress = false;
-				if (dwFlagThreadsStatus == false) {
-					ResumeThreads(PROCESS_ID);
-					dwFlagThreadsStatus = true;
-				}
-			}
-		}
-		else
-		{
-			CheckPress = true;
-		}
-	}
-}
-void HotkeyPress() {
-	bool CheckPress;
-	while (true) {
-
-		if (GetAsyncKeyState(VK_SHIFT) < 0) {
-			if (CheckPress == true) {
-				CheckPress = false;
-				// Codigo aqui ...
-			}
-		}
-		else
-		{
-			CheckPress = true;
-		}
-	}
-}
-
-// Comandos de Hotkeys
-void SuspendThread() {
-	std::thread t1(HotkeySuspend); // Executa Thread
-	t1.detach(); // desanexar t1 do thread principal
-}
-void ResumeThread() {
-	std::thread t1(HotkeyResume); // Executa Thread
-	t1.detach(); // desanexar t1 do thread principal
-}
-void HotkeyPressThread() {
-	std::thread t1(HotkeyPress); // Executa Thread
-	t1.detach(); // desanexar t1 do thread principal
-}
-#pragma endregion
-
+//  Main
 int main()
 {
 	// Aprensenta uma UI de Welcome na inicializacao
@@ -126,12 +53,6 @@ int main()
 
 	printf("Processo encontrado!\nNome: %s\t\tPID: %d\n", PROCESS_NAME, PROCESS_ID);
 	
-	// Inicia Hotkeys Para Pausar e Retomar as Threads do processo.
-	SuspendThread();
-	ResumeThread();
-	printf("Hotkey SuspendThread: ATIVADA");
-	printf("Hotkey ResumeThread: ATIVADA");
-	
 	getchar();					// Espera até que alguma tecla sejá precionada.
 }
 
@@ -143,10 +64,11 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
   * `#include "pch.h"` ->  Este cabeçalho é responsável por incluir cabeçalhos padrões no _Main.cpp_. Isso evita um código surjo. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).   
   * `#include "MemoryTools.h"` ->  Este cabeçalho é responsável por todas as funções de leitura e manipulação da memoria. 
   * `#include "UI.h"` ->  Este cabeçalho é responsável por criar e apresentar telas de boas vindas. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).
-![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true )
- 
-`DWORD PROCESS_ID;` - > Declara a variável responsável por armazenar o ID do seu processo.
+![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
 
+* Variáveis de Configuração do Programa
+  * `DWORD PROCESS_ID;` ->  Está variável é responsável por armazenar o ID do Processo que você deseja acessar. Você pode visualizar o _PID_ de um processo no `Gerenciador de Tarefas > Selecione a aba Serviços`.
+![Gerenciador_de_Tarefas_PID](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Gerenciador_de_Tarefas_PID.png?raw=true)
 
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
 
