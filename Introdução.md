@@ -139,6 +139,17 @@ int main()
 }
 
 ```
+
+Iremos realizar uma breve analise de todo o código para esclarecimento.
+
+* **Includes**
+  * `#include "pch.h"` - >  Este cabeçalho é responsável por incluir cabeçalhos padrões no _Main.cpp_. Isso evita um código surjo. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).   
+  * `#include "MemoryTools.h"`
+  * `#include "UI.h"`
+ 
+`DWORD PROCESS_ID;` - > Declara a variável responsável por armazenar o ID do seu processo.
+
+
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
 
 
