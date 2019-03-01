@@ -4,7 +4,7 @@ Nesta pagina você irá encontrar toda a documentação do projeto [Process Memo
 > **Process Memory Tools diz:** _"Deixe toda a infraestrutura de Leitura e manipulação dos processos conosco!"_
 
 # Nossa História
-O altruísta projeto nasceu ao constatar-se a ausência de bibliotecas para o desenvolvimento de cheats com uma boa documentação em Português, linguagem inteligível e com forte possibilidade de resiliência aos mais diversos cenários.
+O altruísta _Process Memory Tools_ nasceu ao constatar-se a ausência de bibliotecas para o desenvolvimento de cheats com uma boa documentação em Português, linguagem inteligível e com forte possibilidade de resiliência aos mais diversos cenários.
 
 É fato que existe diversos projetos que realizam este trabalho. Muitas delas com pouca qualidade, outras excelentes e com _features_ realmente interessantes, contudo em alguns contextos algumas destas podem não ser uma solução adequada devido aos mais diversos fatores como _complexidade_, _ausência de documentação ou qualidade na mesma_, _falta de suporte a tipos de dados personalizados na leitura/escrita na memoria_ (Ex: binário, Byte, 2 Bytse, 4 Bytes e etc ), _falta de suporte as arquiteturas x86 e x64_.
 
