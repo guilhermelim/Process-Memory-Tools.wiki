@@ -61,7 +61,7 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
 * **Includes**
   * `#include "pch.h"` ->  Este cabeçalho é responsável por incluir cabeçalhos padrões no _Main.cpp_. Isso evita um código surjo. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).
   * `#include "UI.h"` ->  Este cabeçalho é responsável por criar e apresentar telas de boas vindas. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).
-  * `#include "MemoryTools.h"` ->  Este cabeçalho é responsável por todas as funções de leitura e manipulação da memoria. 
+  * `#include "MemoryTools.h"` ->  Este cabeçalho é responsável por todas as funções de leitura e manipulação da memoria na qual esta documentação é dedicada.
 
 * **Variáveis de Configuração do Programa**
   * `DWORD PROCESS_ID;` ->  Está variável é responsável por armazenar o ID do Processo que você deseja acessar. Você pode visualizar o _PID_ de um processo no `Gerenciador de Tarefas > Detalhes`.
