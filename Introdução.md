@@ -11,7 +11,7 @@ O altruísta projeto nasceu ao constatar-se a ausência de bibliotecas para o de
 Com o apoio e contribuição de alguns pioneiros na produção e desenvolvimento de conteúdo relacionado a Cheats no Brasil a comunidade [{ Code Building }](https://codebuilding.org/) teve papel determinante para o desenvolvimento deste material. Não posso deixar de mencionar que grande parte desse projeto foi insuflado da serie de vídeo aulas no YouTube do [SmoLL-iCe](https://github.com/SmoLL-iCe) acessível através da play list [C++ Tutoriais](https://www.youtube.com/playlist?list=PLBNeb8Dv3L2xshwNEsUK30hB3SRyuuxWL).
 
 # Nossa Missão
-> Desenvolver e Simplificar o desenvolvimento de Cheats com designe de código elegante, resiliência e rápida intrusão para os noviços.
+> Desenvolver e Simplificar o desenvolvimento de Cheats com um designe de código elegante, resiliência e rápida intrusão para os noviços.
 
 Está ferramenta tem como público alvo programadores Brasileiros, Portugueses e de outras nacionalidades de linguá portuguesa. Temos o esforço de ao codificar e comentar os trechos de código, escrevê-los em português, contudo as funções do programa estarão quase sempre em inglês para fins de organização e designer de código mais elegante.
 
