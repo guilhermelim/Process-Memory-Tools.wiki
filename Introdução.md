@@ -147,7 +147,13 @@ int main()
 }
 ```
 
-Você também pode criar os seus próprios modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE%20BUILDING).
+Você também pode criar os seus próprios modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE%20BUILDING). 
+
+**Eu recomendo as seguintes configurações:**
+* Font: ANSI Shadow
+* Character Width: Full
+* Character Height: Full
+<br />
 ![UIGenerator](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/UIGenerator.gif?raw=true)
 
 # Uma breve apresentação do arquivo `MemoryTools.h`<br />
