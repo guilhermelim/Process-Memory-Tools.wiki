@@ -22,4 +22,4 @@ Você pode começar fazendo o [download do projeto](https://github.com/guilherme
 
 # Contato para Contribuições e Duvidas
 - __Discord__ [{ Code Building }](https://discord.gg/tDbJQ4K)
-- __Discord Guilherme Lima:__ *`Guilherme Lima 👑#2384`*
+- __Discord do Desenvolvedor:__ *`Guilherme Lima 👑#2384`*
