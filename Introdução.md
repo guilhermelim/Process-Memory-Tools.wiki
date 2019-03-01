@@ -1,13 +1,13 @@
 # Abrindo o Projeto
 Neste tópico iremos abordar os primeiros passos ao abrir o projeto, explicar algumas características relacionadas a organização das pastas, códigos assim como também ações que você deve tomar para garantir que tudo vai está funcionando corretamente.
 
-Você pode começar fazendo o [🔗download do projeto através deste link](https://github.com/guilhermelim/Process-Memory-Tools/archive/master.zip) ou diretamente na pagina principal pressionando o botão `Clone or download > Download ZIP`
+Você pode começar fazendo o 🔗[download do projeto através deste link](https://github.com/guilhermelim/Process-Memory-Tools/archive/master.zip) ou diretamente na pagina principal pressionando o botão `Clone or download > Download ZIP`
 
 ![Fazendo o Download do Projeto](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Download_Projeto.gif?raw=true)
 
 Após ter efetuado o download utilize um descompactador de arquivos de sua preferencia para extrair os arquivos compactado no formato ZIP.
 ![Descompactar o Arquivo ZIP](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Descompactar_Projeto.gif?raw=true)
-> Recomendo a utilização do [🔗Bandizip](https://www.bandisoft.com/bandizip), que embora não seja tão popular como o seu concorrente mais forte [🔗WinRAR](https://www.win-rar.com/download.html) o mesmo oferece melhor desempenho e uma quantidade superior de suporte a variedades de tipos de arquivos diferentes.
+> Recomendo a utilização do 🔗[Bandizip](https://www.bandisoft.com/bandizip), que embora não seja tão popular como o seu concorrente mais forte 🔗[WinRAR](https://www.win-rar.com/download.html) o mesmo oferece melhor desempenho e uma quantidade superior de suporte a variedades de tipos de arquivos diferentes.
 
 
 Com o projeto aberto para garantir que tudo vai funcionar corretamente é importante certificasse que nas propriedades de configuração geral em padrões do projeto você esteja utilizando Conjunto de Caracteres Multibyte. Com o botão direito do mouse no projeto navegue até: `Process Memory Tools > 🔧 Propriedades > Propriedades de Configuração > Geral > Padrões do Projeto > Conjunto de Caracteres: Usar Conjunto de Caracteres Multibyte`
