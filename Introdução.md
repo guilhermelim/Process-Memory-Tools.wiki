@@ -79,6 +79,7 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
 
 # Uma breve apresentação do arquivo `UI.h`<br />
 ![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
+> Demostração do UI.h sendo utilizado na inicialização do programa.
 
 ```cpp
 #pragma once
@@ -133,9 +134,20 @@ void SetTitle() {
 }
 
 ```
-/*
-Você pode criar modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE%20BUILDING).
 
+Para utilizar o `UI.h` basta incluir a biblioteca no seu `Main.cpp` e depois executar a função seguindo o exemplo de código a seguir.
+```cpp
+#include "UI.h"
+
+int main()
+{
+	// Apresenta uma UI de Welcome na inicialização
+	SetTitle_lithe(); // Você pode alterar o modelo de acordo com sua preferencia no header UI.h
+	getchar();
+}
+```
+
+Você também pode criar os seus próprios modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE%20BUILDING).
 ![UIGenerator](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/UIGenerator.gif?raw=true)
 
 # Uma breve apresentação do arquivo `MemoryTools.h`<br />
