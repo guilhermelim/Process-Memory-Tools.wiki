@@ -20,6 +20,7 @@ Com o projeto aberto para garantir que tudo vai funcionar corretamente é import
 </h3>
 
 No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp`, `UI.h`, `MemoryTools.h`.
+<br />
  - Uma breve apresentação do arquivo `Main.cpp`<br />
 De principio o `Main.cpp` pode parecer complicado de entender devido a quantidade de Hotkeys implementadas. Mas não se preocupe, elas foram feitas para poupar o seu trabalho e se você desejar fique a vontade para apagar todas as hotkeys e posteriormente implementá-las ou não a sua maneirei.
 
