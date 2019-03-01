@@ -3,9 +3,10 @@ Neste tópico iremos abordar os primeiros passos ao abrir o projeto, explicar al
 
 Você pode começar fazendo o [download do projeto através deste link](https://github.com/guilhermelim/Process-Memory-Tools/archive/master.zip) ou diretamente na pagina principal pressionando o botão `Clone or download > Download ZIP`
 
-![Fazendo o Download do Projeto](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/%20Download_Projeto.gif?raw=true)
+![Fazendo o Download do Projeto](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Download_Projeto.gif?raw=true)
 
 Após ter efetuado o download utilize um descompactador de arquivos de sua preferencia para extrair os arquivos compactado no formato ZIP.
 ![Descompactar o Arquivo ZIP](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Descompactar_Projeto.gif?raw=true)
 
 Com o projeto aberto é importante certificasse que nas propriedades de configuração geral em padrões do projeto você esteja utilizando Conjunto de Caracteres Multibyte. Com o botão direito do mouse no projeto navegue até: `Process Memory Tools > 🔧 Propriedades > Propriedades de Configuração > Geral > Padrões do Projeto > Conjunto de Caracteres: Usar Conjunto de Caracteres Multibyte`
+![Usar Conjunto de Caracteres Multibyte](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Conjunto_de_Caracteres.gif?raw=true)
