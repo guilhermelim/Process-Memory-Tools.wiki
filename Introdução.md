@@ -19,3 +19,7 @@ Sabemos que o seu tempo é a coisa mais valiosa que existe. O tempo que você le
 
 # Por Onde Começar?
 Você pode começar fazendo o [download do projeto](https://github.com/guilhermelim/Process-Memory-Tools/archive/master.zip) ou fazendo um clone do mesmo no [GitHub](https://desktop.github.com/) com o comando: `$ git clone git://github.com/guilhermelim/Process-Memory-Tools.git` e depois o abrindo no [Visual Studio](https://visualstudio.microsoft.com) para entrar no Lado Sombrio da Força.
+
+# Contato para Contribuições e Duvidas
+- __Discord__ [{ Code Building }](https://discord.gg/tDbJQ4K)
+- __Discord Guilherme Lima:__ *`Guilherme Lima 👑#2384`*
