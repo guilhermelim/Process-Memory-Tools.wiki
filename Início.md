@@ -1,8 +1,9 @@
 # Prefacio
-Nesta pagina você irá encontrar toda a documentação do projeto [Process Memory Tools](https://github.com/guilhermelim/Process-Memory-Tools). Nascemos com o intuito de simplificar e reduzir o seu tempo no desenvolvimento de ferramentas que manipulam processos no windows. Com está ferramenta você será capaz de despender o seu tempo naquilo que realmente importa, no desenvolvimento do seu cheat. 
+Nesta pagina você irá encontrar toda a documentação do projeto [Process Memory Tools](https://github.com/guilhermelim/Process-Memory-Tools). Nascemos com o intuito de simplificar e reduzir o seu tempo no desenvolvimento de ferramentas que manipulam processos no Windows. Com está ferramenta você será capaz de empenhar o seu tempo naquilo que realmente importa, no desenvolvimento do seu cheat. 
 
-Deixe toda a infraestrutura de Ler e Escrever na memoria conosco!
+> **Process Memory Tools diz:** _"Deixe toda a infraestrutura de Leitura e manipulação dos processos conosco!"_
 
 # Nossa História
- Este projeto nasceu devido ao altruísmo de seu autor `Guilherme Lima` ao notar a ausência bibliotecas para o desenvolvimento de cheats com uma linguagem inteligível e com uma boa documentação e possibilidade de adaptação.
+O altruísta projeto nasceu ao constatar-se a ausência de bibliotecas para o desenvolvimento de cheats com uma boa documentação em Português, linguagem inteligível e com forte possibilidade de resiliência aos mais diversos cenários.
 
+É fato que existe diversos projetos que realizam este trabalho. Muitas delas com pouca qualidade e outras excelentes e com _features_ realmente interessantes, contudo em alguns contextos podem não ser uma solução adequada devido aos mais diversos fatores como _complexidade_, _ausência de documentação ou qualidade na mesma_, _falta de suporte a tipos de dados personalizados na leitura/escrita na memoria_ (Ex: binário, Byte, 2 Bytse, 4 Bytes e etc ), _falta de suporte a arquiteturas x86 e x64_.
