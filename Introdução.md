@@ -62,7 +62,6 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
   * `#include "pch.h"` ->  Este cabeçalho é responsável por incluir cabeçalhos padrões no _Main.cpp_. Isso evita um código surjo. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).   
   * `#include "MemoryTools.h"` ->  Este cabeçalho é responsável por todas as funções de leitura e manipulação da memoria. 
   * `#include "UI.h"` ->  Este cabeçalho é responsável por criar e apresentar telas de boas vindas. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).
-![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
 
 * **Variáveis de Configuração do Programa**
   * `DWORD PROCESS_ID;` ->  Está variável é responsável por armazenar o ID do Processo que você deseja acessar. Você pode visualizar o _PID_ de um processo no `Gerenciador de Tarefas > Detalhes`.
@@ -70,6 +69,7 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
 
 * **Função main()**
   * `SetTitle_lithe();` ->  Apresenta uma UI de Welcome na inicialização.
+![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
   * `const char PROCESS_NAME[] = "Game.exe";` ->  Determina o processo alvo que você irá hackear.
   * `PROCESS_ID = GetProcessID(PROCESS_NAME);` ->  Pega o PID do processo especificado através do seu nome.
   * `if (PROCESS_ID == 0) {};` ->  Se a variável _PROCESS_NAME_ retornar 0 significa que não foi possível encontrar o processo. Caso a condição seja verdadeira ele apresenta uma mensagem de informando que o processo está fechado e em seguida fecha o programa.
