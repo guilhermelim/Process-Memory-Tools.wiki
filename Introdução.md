@@ -69,7 +69,6 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
 
 * **Função main()**
   * `SetTitle_lithe();` ->  Apresenta uma UI de Welcome na inicialização.
-![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
   * `const char PROCESS_NAME[] = "Game.exe";` ->  Determina o processo alvo que você irá hackear.
   * `PROCESS_ID = GetProcessID(PROCESS_NAME);` ->  Pega o PID do processo especificado através do seu nome.
   * `if (PROCESS_ID == 0) {};` ->  Se a variável _PROCESS_NAME_ retornar 0 significa que não foi possível encontrar o processo. Caso a condição seja verdadeira ele apresenta uma mensagem de informando que o processo está fechado e em seguida fecha o programa.
@@ -79,20 +78,12 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
 
 # Uma breve apresentação do arquivo `UI.h`<br />
+![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
+
 ```cpp
 #pragma once
 #include <Windows.h>
 #include <iostream>
-
-/*
-	Você pode criar modelhos personalisados de UI atráves do site http://patorjk.com/software/taag.
-	Recomendo utilizar as seguintes configurações:
-	Font: ANSI Shadow
-	Character Width: Full
-	Character Height: Full
-	Link de Test: http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=TEST
-
-*/
 
 void SetTitle_lithe() {
 	SetConsoleTitle("Process Memory Tools C++ - Family { CODE BUILDING }");
@@ -142,6 +133,9 @@ void SetTitle() {
 }
 
 ```
+/*
+Você pode criar modelos personalizados de UI através do site [patorjk](http://patorjk.com/software/taag/#p=display&h=0&v=0&f=ANSI%20Shadow&t=CODE BUILDING).
+![UIGenerator](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/UIGenerator.gif?raw=true)
 
 # Uma breve apresentação do arquivo `MemoryTools.h`<br />
 > Você irá encontrar todos os detalhes para a utilização deste cabeçalho no restante da documentação.
