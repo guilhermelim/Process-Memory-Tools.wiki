@@ -143,9 +143,9 @@ int main()
 Iremos realizar uma breve analise de todo o código para esclarecimento.
 
 * **Includes**
-  * `#include "pch.h"` - >  Este cabeçalho é responsável por incluir cabeçalhos padrões no _Main.cpp_. Isso evita um código surjo. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).   
-  * `#include "MemoryTools.h"`
-  * `#include "UI.h"`
+  * `#include "pch.h"` ->  Este cabeçalho é responsável por incluir cabeçalhos padrões no _Main.cpp_. Isso evita um código surjo. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).   
+  * `#include "MemoryTools.h"` ->  Este cabeçalho é responsável por todas as funções de leitura e manipulação da memoria. 
+  * `#include "UI.h"` ->  Este cabeçalho é responsável por criar e apresentar telas de boas vindas. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).   
  
 `DWORD PROCESS_ID;` - > Declara a variável responsável por armazenar o ID do seu processo.
 
