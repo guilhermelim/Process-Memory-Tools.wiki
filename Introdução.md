@@ -16,3 +16,6 @@ Com o apoio e contribuição de alguns pioneiros na produção e desenvolvimento
 Está ferramenta tem como público alvo programadores Brasileiros, Portugueses e de outras nacionalidades de linguá portuguesa. Temos o esforço de ao codificar e comentar os trechos de código, escrevê-los em português, contudo as funções do programa estarão quase sempre em inglês para fins de organização e designer de código mais elegante.
 
 Sabemos que o seu tempo é a coisa mais valiosa que existe. O tempo que você levou para ler estás linhas foram únicos e jamais irá se repetir! Sabendo disso é nossa preocupação que este projeto possua uma sintaxe de código extremamente simplificada com uma documentação robusta mais não enfadonha.
+
+# Por Onde Começar?
+Você pode começar fazendo o [download do projeto](https://github.com/guilhermelim/Process-Memory-Tools/archive/master.zip) ou clonando no GitHub com o comando: `$ git clone git://github.com/guilhermelim/Process-Memory-Tools.git` e depois abrindo o projeto no Visual Studio para entrar no lado negro da força.
