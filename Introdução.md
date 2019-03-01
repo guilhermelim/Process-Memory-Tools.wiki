@@ -14,3 +14,5 @@ Com o apoio e contribuição de alguns pioneiros na produção e desenvolvimento
 > Desenvolver e Simplificar o desenvolvimento de Cheats com designe de código elegante, resiliência e rápida intrusão para os noviços.
 
 Está ferramenta tem como foco programadores Brasileiros, Portugueses e outras nacionalidades e públicos de linguá portuguesa. Temos o esforço de ao codificar e comentar os trechos de código, escrevê-los em português, contudo as funções do programa estarão quase sempre em inglês para fins de organização e designer de código mais elegante.
+
+Sabemos que o seu tempo é a coisa mais valiosa que existe. O tempo que você levou para ler estás linhas foram únicos e jamais irá se repetir! Sabendo disso é nossa preocupação que este projeto possua uma sintaxe de código extremamente simplificada.
