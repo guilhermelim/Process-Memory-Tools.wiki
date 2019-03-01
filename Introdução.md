@@ -23,3 +23,5 @@ Você pode começar fazendo o [download do projeto](https://github.com/guilherme
 # Contato para Contribuições e Duvidas
 - __Grupo no Discord__ [{ Code Building }](https://discord.gg/tDbJQ4K)
 - __Discord do Desenvolvedor:__ *`Guilherme Lima 👑#2384`*
+
+Obs: A comunidade _Code Building_ é um grupo aberto para qualquer individuo interessado em aprender a desenvolver cheats, ferramentas e projetos neste seguimento. Porém a mesma não possuía a responsabilidade de dar suporte a este a este repositório. Este projeto é desenvolvido e mantido por um membro do grupo do _Code Building_ com o apoio e ajuda de alguns membros envolvidos.
