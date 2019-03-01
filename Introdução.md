@@ -13,4 +13,4 @@ Com o apoio e contribuição de alguns pioneiros na produção e desenvolvimento
 # Nossa Missão
 > Desenvolver e Simplificar o desenvolvimento de Cheats com designe de código elegante, resiliência e rápida intrusão para os noviços.
 
-Está ferramenta tem como foco programadores Brasileiros, Portugueses e outras nacionalidades e públicos de linguá portuguesa. Temos o esforço de ao codificar e comentar os trechos de código, de escrevê-los em português, contudo as funções do programa estarão quase sempre em inglês para fins de organização e designer de código mais elegante.
+Está ferramenta tem como foco programadores Brasileiros, Portugueses e outras nacionalidades e públicos de linguá portuguesa. Temos o esforço de ao codificar e comentar os trechos de código, escrevê-los em português, contudo as funções do programa estarão quase sempre em inglês para fins de organização e designer de código mais elegante.
