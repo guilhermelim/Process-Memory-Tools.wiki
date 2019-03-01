@@ -16,8 +16,8 @@ Com o projeto aberto para garantir que tudo vai funcionar corretamente é import
 
 # Estrutura de Pastas do Projeto
 ![Estrutura de Pastas do Projeto](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Estrutura_do_Projeto.png?raw=true)
-No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar. 
-- Uma breve apresentação do arquivo `Main.cpp`
+<br />
+No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp, UI.h, MemoryTools.h`. 
+- Uma breve apresentação do arquivo `Main.cpp`<br />
 De principio todo o código do seu hacker será implementado no arquivo `Main.cpp`, há ainda outro arquivo que 
 
-<br />
