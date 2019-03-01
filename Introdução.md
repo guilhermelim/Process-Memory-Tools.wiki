@@ -19,8 +19,122 @@ Com o projeto aberto para garantir que tudo vai funcionar corretamente é import
   <img src="https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Estrutura_do_Projeto.png?raw=true" alt="Estrutura de Pastas do Projeto" width="157" height="235.5" />
 </h3>
 
-No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp, UI.h, MemoryTools.h`.
+No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp`, `UI.h`, `MemoryTools.h`.
  - Uma breve apresentação do arquivo `Main.cpp`<br />
+```cpp
+//	INCLUDES
+#include "pch.h"
+#include <iostream>
+#include "MemoryTools.h"
+#include "UI.h"
+#include <Windows.h>
+#include <thread>
+                                                                                                                                                                                                                                 
+//	Program Settings
+using namespace std;
+
+DWORD PROCESS_ID;
+BOOL  dwFlagThreadsStatus = true;	// Flag de Status de Threads (TRUE -> ResumeThreads | FALSE -> SuspendThreads)
+
+//	HOTKEYS
+#pragma region Hotkeys
+void HotkeySuspend() {
+	bool CheckPress;
+	while (true) {
+
+		if (GetAsyncKeyState(VK_SHIFT) < 0 && GetAsyncKeyState(VK_F1) < 0) {
+			if (CheckPress == true) {
+				CheckPress = false;
+				if (dwFlagThreadsStatus == true) {
+					SuspendThreads(PROCESS_ID);
+					dwFlagThreadsStatus = false;
+				}
+			}
+		}
+		else
+		{
+			CheckPress = true;
+		}
+	}
+}
+void HotkeyResume() {
+	bool CheckPress;
+	while (true) {
+
+		if (GetAsyncKeyState(VK_SHIFT) < 0 && GetAsyncKeyState(VK_F2) < 0) {
+			if (CheckPress == true) {
+				CheckPress = false;
+				if (dwFlagThreadsStatus == false) {
+					ResumeThreads(PROCESS_ID);
+					dwFlagThreadsStatus = true;
+				}
+			}
+		}
+		else
+		{
+			CheckPress = true;
+		}
+	}
+}
+void HotkeyPress() {
+	bool CheckPress;
+	while (true) {
+
+		if (GetAsyncKeyState(VK_SHIFT) < 0) {
+			if (CheckPress == true) {
+				CheckPress = false;
+				// Codigo aqui ...
+			}
+		}
+		else
+		{
+			CheckPress = true;
+		}
+	}
+}
+
+// Comandos de Hotkeys
+void SuspendThread() {
+	std::thread t1(HotkeySuspend); // Executa Thread
+	t1.detach(); // desanexar t1 do thread principal
+}
+void ResumeThread() {
+	std::thread t1(HotkeyResume); // Executa Thread
+	t1.detach(); // desanexar t1 do thread principal
+}
+void HotkeyPressThread() {
+	std::thread t1(HotkeyPress); // Executa Thread
+	t1.detach(); // desanexar t1 do thread principal
+}
+#pragma endregion
+
+int main()
+{
+	// Aprensenta uma UI de Welcome na inicializacao
+	SetTitle_lithe(); // - Altera o modelo de acordo com sua preferencia no header UI.h
+	
+	// Declarando o Process Memory Tools
+	const char PROCESS_NAME[] = "Game.exe";		// Digite o nome do seu processo.
+	PROCESS_ID = GetProcessID(PROCESS_NAME);	// Pega o PID do processo especificado.
+
+	if (PROCESS_ID == 0) {				// Verifica se o processo existe.
+		printf(" O processo '%s' não está em execução, abra e tente novamente!", PROCESS_NAME);
+		getchar();
+		return 0;				// Fecha o programa caso o processo não sejá encontrado.
+	}
+
+	printf("Processo encontrado!\nNome: %s\t\tPID: %d\n", PROCESS_NAME, PROCESS_ID);
+	
+	// Inicia Hotkeys Para Pausar e Retomar as Threads do processo.
+	SuspendThread();
+	ResumeThread();
+	printf("Hotkey SuspendThread: ATIVADA");
+	printf("Hotkey ResumeThread: ATIVADA");
+	
+	getchar();					// Espera até que alguma tecla sejá precionada.
+}
+
+```
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
 
 
