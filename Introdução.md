@@ -23,8 +23,6 @@ No Projeto há apenas trés arquivos relevantes que você certamente irá abrir,
 <br />
  - Uma breve apresentação do arquivo `Main.cpp`<br />
 
-De principio o `Main.cpp` pode parecer complicado de entender devido a quantidade de Hotkeys implementadas. Mas não se preocupe, elas foram feitas para poupar o seu trabalho e se você desejar, fique a vontade para apagar todas as hotkeys e posteriormente implementá-las ou não a sua maneirei.
-
 ```cpp
 //  INCLUDES
 #include "pch.h"
@@ -33,7 +31,7 @@ De principio o `Main.cpp` pode parecer complicado de entender devido a quantidad
                                                                                                                                                                                                                                  
 //  Program Settings
 using namespace std;
-DWORD PROCESS_ID;
+DWORD PROCESS_ID;  // Está variável é responsável por armazenar o ID do Processo que você deseja acessar.
 
 //  Main
 int main()
@@ -42,18 +40,18 @@ int main()
 	SetTitle_lithe(); // - Altera o modelo de acordo com sua preferencia no header UI.h
 	
 	// Declarando o Process Memory Tools
-	const char PROCESS_NAME[] = "Game.exe";		// Digite o nome do seu processo.
-	PROCESS_ID = GetProcessID(PROCESS_NAME);	// Pega o PID do processo especificado.
+	const char PROCESS_NAME[] = "Game.exe";  // Digite o nome do seu processo.
+	PROCESS_ID = GetProcessID(PROCESS_NAME); // Pega o PID do processo especificado.
 
-	if (PROCESS_ID == 0) {				// Verifica se o processo existe.
+	if (PROCESS_ID == 0) {  // Verifica se o processo existe.
 		printf(" O processo '%s' não está em execução, abra e tente novamente!", PROCESS_NAME);
 		getchar();
-		return 0;				// Fecha o programa caso o processo não sejá encontrado.
+		return 0;  // Fecha o programa caso o processo não sejá encontrado.
 	}
 
 	printf("Processo encontrado!\nNome: %s\t\tPID: %d\n", PROCESS_NAME, PROCESS_ID);
 	
-	getchar();					// Espera até que alguma tecla sejá precionada.
+	getchar();  // Espera até que alguma tecla sejá precionada.
 }
 
 ```
@@ -67,7 +65,7 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
 ![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
 
 * Variáveis de Configuração do Programa
-  * `DWORD PROCESS_ID;` ->  Está variável é responsável por armazenar o ID do Processo que você deseja acessar. Você pode visualizar o _PID_ de um processo no `Gerenciador de Tarefas > Selecione a aba Serviços`.
+  * `DWORD PROCESS_ID;` ->  Está variável é responsável por armazenar o ID do Processo que você deseja acessar. Você pode visualizar o _PID_ de um processo no `Gerenciador de Tarefas > Detalhes`.
 ![Gerenciador_de_Tarefas_PID](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Gerenciador_de_Tarefas_PID.png?raw=true)
 
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
