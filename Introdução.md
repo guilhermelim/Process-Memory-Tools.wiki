@@ -36,7 +36,7 @@ DWORD PROCESS_ID;  // Está variável é responsável por armazenar o ID do Proc
 //  Main
 int main()
 {
-	// Aprensenta uma UI de Welcome na inicializacao
+	// Apresenta uma UI de Welcome na inicialização
 	SetTitle_lithe(); // - Altera o modelo de acordo com sua preferencia no header UI.h
 	
 	// Declarando o Process Memory Tools
@@ -64,9 +64,17 @@ Iremos realizar uma breve analise de todo o código para esclarecimento.
   * `#include "UI.h"` ->  Este cabeçalho é responsável por criar e apresentar telas de boas vindas. Você pode obter mais detalhes a respeito no tópico [Arquivos de Cabeçalho](https://github.com/guilhermelim/Process-Memory-Tools).
 ![UI Welcome](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Welcome.gif?raw=true)
 
-* Variáveis de Configuração do Programa
+* **Variáveis de Configuração do Programa**
   * `DWORD PROCESS_ID;` ->  Está variável é responsável por armazenar o ID do Processo que você deseja acessar. Você pode visualizar o _PID_ de um processo no `Gerenciador de Tarefas > Detalhes`.
 ![Gerenciador_de_Tarefas_PID](https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Gerenciador_de_Tarefas_PID.png?raw=true)
+
+* **Função main()**
+  * `SetTitle_lithe();` ->  Apresenta uma UI de Welcome na inicialização.
+  * `const char PROCESS_NAME[] = "Game.exe";` ->  Determina o processo alvo que você irá hackear.
+  * `PROCESS_ID = GetProcessID(PROCESS_NAME);` ->  Pega o PID do processo especificado através do seu nome.
+  * `if (PROCESS_ID == 0) {};` ->  Se a variável _PROCESS_NAME_ retornar 0 significa que não foi possível encontrar o processo. Caso a condição seja verdadeira ele apresenta uma mensagem de informando que o processo está fechado e em seguida fecha o programa.
+  * `printf("Processo encontrado!\nNome: %s\t\tPID: %d\n", PROCESS_NAME, PROCESS_ID);` ->  Escreve no console o nome e PID do processo encontrado.
+  * `getchar();` ->  Espera até que alguma tecla seja pressionada e depois o programa fecha.
 
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
 
