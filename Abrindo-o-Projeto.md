@@ -1,1 +1,0 @@
-Neste tópico iremos abordar os primeiros passos ao abrir o projeto, explicar algumas características relacionadas e ações que você deve tomar para começar. Após fazer o 
