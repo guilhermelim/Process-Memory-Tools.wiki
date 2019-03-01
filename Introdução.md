@@ -18,8 +18,9 @@ Com o projeto aberto para garantir que tudo vai funcionar corretamente é import
 <h3 align="lest">
   <img src="https://github.com/guilhermelim/Process-Memory-Tools/blob/master/WIKI/Estrutura_do_Projeto.png?raw=true" alt="Estrutura de Pastas do Projeto" width="157" height="235.5" />
 </h3>
-No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp, UI.h, MemoryTools.h`. 
-- Uma breve apresentação do arquivo `Main.cpp`<br />
+
+No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp, UI.h, MemoryTools.h`.
+ - Uma breve apresentação do arquivo `Main.cpp`<br />
 > Na maior parte do tempo será principalmente este o arquivo que você irá utilizar para desenvolver o seu cheat.
 
 
