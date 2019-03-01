@@ -21,7 +21,7 @@ Com o projeto aberto, para garantir que tudo vai funcionar corretamente é impor
 
 No Projeto há apenas trés arquivos relevantes que você certamente irá abrir, ler, alterar e utilizar são eles: `Main.cpp`, `UI.h`, `MemoryTools.h`.
 <br />
- - Uma breve apresentação do arquivo `Main.cpp`<br />
+# Uma breve apresentação do arquivo `Main.cpp`<br />
 
 ```cpp
 //  INCLUDES
