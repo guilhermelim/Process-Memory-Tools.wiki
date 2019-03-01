@@ -37,7 +37,7 @@ DWORD PROCESS_ID;  // Está variável é responsável por armazenar o ID do Proc
 int main()
 {
 	// Apresenta uma UI de Welcome na inicialização
-	SetTitle_lithe(); // - Altera o modelo de acordo com sua preferencia no header UI.h
+	SetTitle_lithe(); // Você pode alterar o modelo de acordo com sua preferencia no header UI.h
 	
 	// Declarando o Process Memory Tools
 	const char PROCESS_NAME[] = "Game.exe";  // Digite o nome do seu processo.
