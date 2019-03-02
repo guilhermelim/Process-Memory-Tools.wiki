@@ -1,5 +1,5 @@
 <h3 align="center">
-  <img src="README/Process Memory Tools capa.png" alt="Screenshot da Aplicação" />
+  <img src="https://github.com/guilhermelim/Process-Memory-Tools/blob/master/README/Process%20Memory%20Tools%20capa.png?raw=true" alt="Logomarca" />
 </h3>
 
 # Prefacio
